@@ -1,0 +1,695 @@
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+npm notice
+npm notice New minor version of npm available! 11.6.2 -> 11.12.1
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.12.1
+npm notice To update run: npm install -g npm@11.12.1
+npm notice
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+Environment variables loaded from .env
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
+Deploying migrations for postgresql
+Database URL: postgresql://postgres:sua-senha-super-secreta@evolution-postgres:5432/evolution?schema=public
+
+> evolution-api@2.3.7 db:deploy
+> node runWithProvider.js "rm -rf ./prisma/migrations && cp -r ./prisma/DATABASE_PROVIDER-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/DATABASE_PROVIDER-schema.prisma"
+
+Environment variables loaded from .env
+Prisma schema loaded from prisma/postgresql-schema.prisma
+Datasource "db": PostgreSQL database "evolution_db", schema "evolution_api" at "postgres:5432"
+
+Error: P1001: Can't reach database server at `postgres:5432`
+
+Please make sure your database server is running at `postgres:5432`.
+Error executing command: rm -rf ./prisma/migrations && cp -r ./prisma/postgresql-migrations ./prisma/migrations && npx prisma migrate deploy --schema ./prisma/postgresql-schema.prisma
+Migration failed
