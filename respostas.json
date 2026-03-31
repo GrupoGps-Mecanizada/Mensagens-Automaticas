@@ -3,7 +3,7 @@
     "bot_nome": "GPS Responde",
     "palavra_ativacao": "gps responde",
     "numero_notificacao": "5531999532405",
-    "instancia": "meu-numero",
+    "instancia": "meu-robo",
     "ativo": true,
     "mensagem_boas_vindas": "Olá! Bem-vindo ao *GPS Responde* 👋\nSobre o que você tem dúvida?\n\n{menu}\n\nDigite o número da opção desejada.",
     "mensagem_fallback": "Não entendi sua dúvida 😕\nVou encaminhar para o responsável. Aguarde!",
