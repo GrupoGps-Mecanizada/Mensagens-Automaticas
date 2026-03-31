@@ -78,6 +78,26 @@ services:
     depends_on:
       - evolution-api
 
+  gps-responde:
+    build:
+      context: .
+      dockerfile: Dockerfile.gps
+    container_name: gps_responde
+    restart: always
+    ports:
+      - "8502:8502"
+    env_file:
+      - .env
+    environment:
+      - SERVER_URL=http://evolution-api:8080
+    volumes:
+      - ./respostas.json:/app/respostas.json
+      - ./conversas_ativas.json:/app/conversas_ativas.json
+    networks:
+      - evolution-net
+    depends_on:
+      - evolution-api
+
 networks:
   evolution-net:
     driver: bridge
