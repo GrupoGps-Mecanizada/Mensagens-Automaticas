@@ -1,0 +1,22 @@
+# Variáveis de ambiente (dados sensíveis - NUNCA subir)
+.env
+
+# Ambientes virtuais Python
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Logs
+*.txt
+!requirements.txt
+
+# Dados de conversas ativas (gerado em tempo de execução)
+conversas_ativas.json
+
+# Docker
+.dockerignore
