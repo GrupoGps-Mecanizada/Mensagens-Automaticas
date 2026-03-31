@@ -1,0 +1,35 @@
+{
+  "config": {
+    "bot_nome": "GPS Responde",
+    "palavra_ativacao": "gps responde",
+    "numero_notificacao": "5531999532405",
+    "instancia": "meu-numero",
+    "ativo": true,
+    "mensagem_boas_vindas": "Olá! Bem-vindo ao *GPS Responde* 👋\nSobre o que você tem dúvida?\n\n{menu}\n\nDigite o número da opção desejada.",
+    "mensagem_fallback": "Não entendi sua dúvida 😕\nVou encaminhar para o responsável. Aguarde!",
+    "timeout_minutos": 30
+  },
+  "topicos": [
+    {
+      "id": 1,
+      "nome": "Ponto",
+      "subtopicos": [
+        {
+          "id": 1,
+          "nome": "Horário ADM",
+          "resposta": "O horário administrativo (ADM) é das 08h00 às 17h00, com 1 hora de almoço. Batidas obrigatórias: entrada, saída almoço, retorno almoço e saída."
+        },
+        {
+          "id": 2,
+          "nome": "Turno 16 horas",
+          "resposta": "O turno de 16 horas funciona com escala 2x2: 2 dias trabalhados e 2 dias de folga. Batidas: entrada e saída. Duração do turno: 12h com 4h extras."
+        },
+        {
+          "id": 3,
+          "nome": "Turno 4x4",
+          "resposta": "O turno 4x4 consiste em 4 dias trabalhados seguidos de 4 dias de folga. O horário é fixo por escala. Dúvidas sobre sua escala específica, consulte seu supervisor."
+        }
+      ]
+    }
+  ]
+}
