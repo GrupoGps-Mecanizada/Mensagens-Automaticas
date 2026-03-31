@@ -87,7 +87,7 @@ async def webhook(request: Request):
         return {"status": "ignored"}
 
     instancia = config.get("instancia", "meu-numero")
-    palavra_ativacao = config.get("palavra_ativacao", "gps responde").lower().strip()
+    palavra_ativacao = config.get("palavra_ativacao", "").lower().strip()
     timeout_minutos = config.get("timeout_minutos", 30)
 
     conversas = gps_storage.load_conversas()
@@ -99,7 +99,8 @@ async def webhook(request: Request):
         conversa = None
 
     if not conversa:
-        if palavra_ativacao not in texto.lower():
+        # Se palavra_ativacao estiver vazia, responde qualquer mensagem
+        if palavra_ativacao and palavra_ativacao not in texto.lower():
             return {"status": "ignored"}
 
         menu = montar_menu_principal(topicos)

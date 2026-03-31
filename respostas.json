@@ -1,7 +1,7 @@
 {
   "config": {
     "bot_nome": "GPS Responde",
-    "palavra_ativacao": "gps responde",
+    "palavra_ativacao": "",
     "numero_notificacao": "5531999532405",
     "instancia": "meu-robo",
     "ativo": true,
