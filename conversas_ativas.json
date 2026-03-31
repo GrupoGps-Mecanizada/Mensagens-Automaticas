@@ -1,1 +1,22 @@
-{}
+{
+  "553188089771": {
+    "etapa": "subtopico",
+    "topico_id": 1,
+    "ultimo_contato": "2026-03-31T13:29:37.854058"
+  },
+  "553196783522": {
+    "etapa": "menu_principal",
+    "topico_id": null,
+    "ultimo_contato": "2026-03-31T14:04:08.890991"
+  },
+  "553199901376": {
+    "etapa": "menu_principal",
+    "topico_id": null,
+    "ultimo_contato": "2026-03-31T14:04:12.573357"
+  },
+  "553199532405": {
+    "etapa": "subtopico",
+    "topico_id": 1,
+    "ultimo_contato": "2026-03-31T14:11:13.378602"
+  }
+}
